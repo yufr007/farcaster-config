@@ -1,0 +1,49 @@
+{
+  "name": "onchaintipjar",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "compile": "hardhat compile",
+    "deploy:local": "hardhat run scripts/deploy-local.js --network localhost",
+    "deploy:demo": "hardhat run scripts/deploy-demo.js --network localhost",
+    "deploy:testnet": "hardhat run scripts/deploy-testnet.js --network base-sepolia",
+    "deploy:sepolia": "hardhat run scripts/deploy.ts --network base-sepolia",
+    "deploy:mainnet": "hardhat run scripts/deploy.ts --network base-mainnet",
+    "verify": "hardhat verify --network base-sepolia",
+    "node": "hardhat node"
+  },
+  "dependencies": {
+    "@coinbase/onchainkit": "latest",
+    "@farcaster/frame-sdk": "^0.1.8",
+    "@tanstack/react-query": "^5",
+    "@upstash/redis": "^1.34.4",
+    "dotenv": "^17.2.1",
+    "next": "^15.3.3",
+    "react": "^18",
+    "react-dom": "^18",
+    "viem": "^2.27.2",
+    "wagmi": "^2.16.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "@openzeppelin/contracts": "^5.4.0",
+    "@types/node": "^22",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "eslint": "^8",
+    "eslint-config-next": "15.3.3",
+    "eslint-config-prettier": "^10.1.1",
+    "eslint-plugin-prettier": "^5.2.3",
+    "eslint-plugin-react": "^7.37.4",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "hardhat": "^2.26.3",
+    "postcss": "^8",
+    "prettier": "^3.5.3",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5"
+  }
+}

@@ -1,0 +1,330 @@
+/* OnchainTipJar Extension Styles - Injected into web pages */
+
+.tipjar-button {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  color: white !important;
+  border: none !important;
+  border-radius: 20px !important;
+  padding: 6px 12px !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+  text-decoration: none !important;
+  z-index: 10000 !important;
+  position: relative !important;
+  margin: 0 4px !important;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3) !important;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+}
+
+.tipjar-button:hover {
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4) !important;
+  background: linear-gradient(135deg, #5a6fd8 0%, #6a4190 100%) !important;
+  color: white !important;
+  text-decoration: none !important;
+}
+
+.tipjar-button:active {
+  transform: translateY(0) !important;
+}
+
+.tipjar-button:visited {
+  color: white !important;
+}
+
+.tipjar-button-icon {
+  margin-right: 4px !important;
+  font-size: 14px !important;
+}
+
+/* Platform-specific button adjustments */
+.tipjar-twitter-button {
+  height: 32px !important;
+  font-size: 13px !important;
+  padding: 6px 16px !important;
+}
+
+.tipjar-youtube-button {
+  height: 36px !important;
+  font-size: 14px !important;
+  padding: 8px 16px !important;
+}
+
+.tipjar-instagram-button {
+  height: 30px !important;
+  font-size: 12px !important;
+  padding: 6px 12px !important;
+}
+
+.tipjar-tiktok-button {
+  height: 40px !important;
+  width: 40px !important;
+  border-radius: 50% !important;
+  padding: 0 !important;
+  font-size: 16px !important;
+}
+
+.tipjar-twitch-button {
+  height: 30px !important;
+  font-size: 13px !important;
+  padding: 6px 12px !important;
+}
+
+/* Modal and overlay styles */
+.tipjar-overlay {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  background: rgba(0, 0, 0, 0.5) !important;
+  z-index: 10000 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+}
+
+.tipjar-modal {
+  background: white !important;
+  border-radius: 12px !important;
+  padding: 24px !important;
+  width: 90% !important;
+  max-width: 480px !important;
+  max-height: 80vh !important;
+  overflow-y: auto !important;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2) !important;
+  position: relative !important;
+  color: #1e293b !important;
+}
+
+.tipjar-close {
+  position: absolute !important;
+  top: 12px !important;
+  right: 12px !important;
+  background: none !important;
+  border: none !important;
+  font-size: 20px !important;
+  cursor: pointer !important;
+  color: #64748b !important;
+  width: 32px !important;
+  height: 32px !important;
+  border-radius: 50% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  transition: background 0.2s ease !important;
+}
+
+.tipjar-close:hover {
+  background: #f1f5f9 !important;
+}
+
+.tipjar-creator-info {
+  display: flex !important;
+  align-items: center !important;
+  margin-bottom: 16px !important;
+  padding: 12px !important;
+  background: #f8fafc !important;
+  border-radius: 8px !important;
+}
+
+.tipjar-creator-avatar {
+  width: 40px !important;
+  height: 40px !important;
+  border-radius: 50% !important;
+  margin-right: 12px !important;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  color: white !important;
+  font-weight: bold !important;
+  font-size: 16px !important;
+}
+
+.tipjar-creator-name {
+  font-weight: 600 !important;
+  color: #1e293b !important;
+  margin-bottom: 2px !important;
+}
+
+.tipjar-creator-handle {
+  color: #64748b !important;
+  font-size: 14px !important;
+  text-transform: capitalize !important;
+}
+
+.tipjar-amount-selector {
+  display: grid !important;
+  grid-template-columns: repeat(3, 1fr) !important;
+  gap: 8px !important;
+  margin: 16px 0 !important;
+}
+
+.tipjar-amount-button {
+  padding: 12px 8px !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 8px !important;
+  background: white !important;
+  cursor: pointer !important;
+  text-align: center !important;
+  font-weight: 500 !important;
+  transition: all 0.2s ease !important;
+  font-size: 13px !important;
+  color: #1e293b !important;
+}
+
+.tipjar-amount-button:hover {
+  border-color: #667eea !important;
+  background: #f1f5f9 !important;
+}
+
+.tipjar-amount-button.selected {
+  background: #667eea !important;
+  color: white !important;
+  border-color: #667eea !important;
+}
+
+.tipjar-amount-button small {
+  display: block !important;
+  font-size: 10px !important;
+  opacity: 0.7 !important;
+  margin-top: 2px !important;
+}
+
+.tipjar-message-input {
+  width: 100% !important;
+  padding: 12px !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 8px !important;
+  resize: vertical !important;
+  font-family: inherit !important;
+  margin-top: 12px !important;
+  font-size: 14px !important;
+  color: #1e293b !important;
+  box-sizing: border-box !important;
+}
+
+.tipjar-message-input:focus {
+  outline: none !important;
+  border-color: #667eea !important;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1) !important;
+}
+
+.tipjar-stats {
+  display: flex !important;
+  justify-content: space-between !important;
+  margin-top: 12px !important;
+  padding: 12px !important;
+  background: #f8fafc !important;
+  border-radius: 8px !important;
+  font-size: 14px !important;
+}
+
+.tipjar-stat {
+  text-align: center !important;
+  flex: 1 !important;
+}
+
+.tipjar-stat-value {
+  font-weight: 600 !important;
+  color: #1e293b !important;
+  margin-bottom: 2px !important;
+}
+
+.tipjar-stat-label {
+  color: #64748b !important;
+  font-size: 12px !important;
+}
+
+.tipjar-tip-button {
+  width: 100% !important;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  color: white !important;
+  border: none !important;
+  border-radius: 8px !important;
+  padding: 12px 24px !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+  margin-top: 16px !important;
+  font-family: inherit !important;
+}
+
+.tipjar-tip-button:hover {
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3) !important;
+}
+
+.tipjar-tip-button:disabled {
+  opacity: 0.6 !important;
+  cursor: not-allowed !important;
+  transform: none !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .tipjar-modal {
+    width: 95% !important;
+    padding: 20px !important;
+    margin: 10px !important;
+  }
+  
+  .tipjar-amount-selector {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+  
+  .tipjar-stats {
+    flex-direction: column !important;
+    gap: 8px !important;
+  }
+}
+
+/* Platform-specific integrations */
+
+/* Twitter/X specific */
+[data-testid="tweet"] .tipjar-button {
+  margin-left: 8px !important;
+}
+
+/* YouTube specific */
+#subscribe-button ~ .tipjar-button {
+  margin-left: 8px !important;
+}
+
+/* Instagram specific */
+article .tipjar-button {
+  margin-top: 8px !important;
+}
+
+/* Animation for button appearance */
+@keyframes tipjar-fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tipjar-button {
+  animation: tipjar-fadeIn 0.3s ease-out !important;
+}
+
+/* Prevent conflicts with site styles */
+.tipjar-button * {
+  box-sizing: border-box !important;
+}
+
+.tipjar-modal * {
+  box-sizing: border-box !important;
+}
