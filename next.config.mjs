@@ -4,6 +4,8 @@ const nextConfig = {
   output: 'export',
   trailingSlash: true,
   distDir: 'docs',
+  basePath: '/farcaster-config',
+  assetPrefix: '/farcaster-config',
   images: {
     unoptimized: true
   },
