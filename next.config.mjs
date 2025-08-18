@@ -3,9 +3,7 @@ const nextConfig = {
   // GitHub Pages deployment configuration
   output: 'export',
   trailingSlash: true,
-  distDir: 'docs',
-  basePath: '/farcaster-config',
-  assetPrefix: '/farcaster-config',
+  distDir: 'build',
   images: {
     unoptimized: true
   },
