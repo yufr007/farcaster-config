@@ -42,7 +42,7 @@ Smart Contract: 0xd9145CCE52D386f254917e481eB44e9943F39138
 
 #### **Technical Details:**
 - **GitHub Repository**: `[Your GitHub repo URL]`
-- **Demo URL**: `http://localhost:3000` (or deployed URL if you have one)
+- **Demo URL**: `https://tipjar.social` (or `http://localhost:3000` for local demo)
 - **Smart Contract Address**: `0xd9145CCE52D386f254917e481eB44e9943F39138`
 - **Network**: `Base Sepolia Testnet`
 
@@ -93,7 +93,7 @@ Targeting 50M+ Web3 creators across major platforms. Addresses the $104B creator
 **Double-check these details:**
 - [ ] Project name is exactly: **OnchainTipJar**
 - [ ] Contract address: **0xd9145CCE52D386f254917e481eB44e9943F39138**
-- [ ] Demo URL works: **http://localhost:3000**
+- [ ] Demo URL works: **https://tipjar.social** (or localhost:3000)
 - [ ] Category selected: **Mini Apps**
 - [ ] All required fields completed
 
@@ -146,7 +146,7 @@ Targeting 50M+ Web3 creators across major platforms. Addresses the $104B creator
 ## 📞 **Support & Questions**
 
 If you encounter any issues during submission:
-1. Check that localhost:3000 is still running
+1. Check that tipjar.social is accessible (or localhost:3000 is running)
 2. Verify smart contract address is correct
 3. Ensure all form fields are properly filled
 4. Contact Devfolio support if technical issues persist

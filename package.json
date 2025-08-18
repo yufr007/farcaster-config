@@ -7,6 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
+    "export": "next build",
+    "deploy": "npm run export && touch docs/.nojekyll && echo 'tipjar.social' > docs/CNAME",
     "compile": "hardhat compile",
     "deploy:local": "hardhat run scripts/deploy-local.js --network localhost",
     "deploy:demo": "hardhat run scripts/deploy-demo.js --network localhost",

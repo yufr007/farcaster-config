@@ -1,5 +1,12 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // GitHub Pages deployment configuration
+  output: 'export',
+  trailingSlash: true,
+  distDir: 'docs',
+  images: {
+    unoptimized: true
+  },
   // Silence warnings
   // https://github.com/WalletConnect/walletconnect-monorepo/issues/1908
   webpack: (config) => {
