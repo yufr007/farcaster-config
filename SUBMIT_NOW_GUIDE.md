@@ -42,7 +42,7 @@ Smart Contract: 0xd9145CCE52D386f254917e481eB44e9943F39138
 
 #### **Technical Details:**
 - **GitHub Repository**: `[Your GitHub repo URL]`
-- **Demo URL**: `https://tipjar.social` (or `http://localhost:3000` for local demo)
+- **Demo URL**: `https://yufr007.github.io/farcaster-config`
 - **Smart Contract Address**: `0xd9145CCE52D386f254917e481eB44e9943F39138`
 - **Network**: `Base Sepolia Testnet`
 
@@ -93,7 +93,7 @@ Targeting 50M+ Web3 creators across major platforms. Addresses the $104B creator
 **Double-check these details:**
 - [ ] Project name is exactly: **OnchainTipJar**
 - [ ] Contract address: **0xd9145CCE52D386f254917e481eB44e9943F39138**
-- [ ] Demo URL works: **https://tipjar.social** (or localhost:3000)
+- [ ] Demo URL works: **https://yufr007.github.io/farcaster-config**
 - [ ] Category selected: **Mini Apps**
 - [ ] All required fields completed
 
